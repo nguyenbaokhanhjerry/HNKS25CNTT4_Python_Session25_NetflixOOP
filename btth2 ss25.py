@@ -147,7 +147,6 @@ def main():
                     if new_limit <= 0:
                         print("Giới hạn phải lớn hơn 0!")
                         continue
-
                     NetflixAccount.update_max_profiles(
                         new_limit
                     )
